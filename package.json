@@ -1,0 +1,24 @@
+{
+  "name": "technova-digital-agency",
+  "version": "1.0.0",
+  "description": "TechNova Digital Agency - Full Stack Application",
+  "main": "server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "nodemon backend/server.js",
+    "client": "cd frontend && npm start",
+    "dev-all": "concurrently \"npm run dev\" \"npm run client\""
+  },
+  "keywords": ["react", "node", "express", "digital-agency"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "body-parser": "^1.20.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1",
+    "concurrently": "^8.2.2"
+  }
+}
